@@ -1,0 +1,6 @@
+{
+  "name": "PromptShield",
+  "description": "LLM Security Firewall protecting AI applications against prompt injection, jailbreaks, secret leaks, and unsafe outputs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
